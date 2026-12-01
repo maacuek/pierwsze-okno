@@ -9,5 +9,6 @@
     Height="300"
     WindowStartupLocation="CenterScreen">
     <TextBlock Text="Własny tekst"
-        FontSize="32" />
+        FontSize="32"
+        FontWeight="Bold" />
 </Window>
